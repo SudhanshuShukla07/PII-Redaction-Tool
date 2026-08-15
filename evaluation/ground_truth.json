@@ -1,0 +1,264 @@
+[
+  {
+    "source": "paragraph_26",
+    "text": "Registered Office: 11/3, 11/4 and 11/5, Village Birdewadi, Chakan Taluka - Khed, Pune \u2013 410 501, Maharashtra, India;",
+    "entities": [
+      {
+        "type": "ADDRESS",
+        "text": "11/3, 11/4 and 11/5, Village Birdewadi, Chakan Taluka - Khed, Pune \u2013 410 501, Maharashtra, India"
+      }
+    ]
+  },
+  {
+    "source": "paragraph_27",
+    "text": "Corporate Office: 201, Tower 2, Montreal Business Centre, Off Pallod Farms, Baner, Pune \u2013 411 045, Maharashtra, India;",
+    "entities": [
+      {
+        "type": "ADDRESS",
+        "text": "201, Tower 2, Montreal Business Centre, Off Pallod Farms, Baner, Pune \u2013 411 045, Maharashtra, India"
+      }
+    ]
+  },
+  {
+    "source": "paragraph_28",
+    "text": "Contact Person: Sarthak Malvadkar, Company Secretary and Compliance Officer; Telephone: + 91 20 4505 3237;",
+    "entities": [
+      {
+        "type": "PERSON",
+        "text": "Sarthak Malvadkar"
+      },
+      {
+        "type": "PHONE",
+        "text": "+ 91 20 4505 3237"
+      }
+    ]
+  },
+  {
+    "source": "paragraph_29",
+    "text": "E-mail: cs.connect@kshinternational.com; Website: www.kshinternational.com",
+    "entities": [
+      {
+        "type": "EMAIL",
+        "text": "cs.connect@kshinternational.com"
+      }
+    ]
+  },
+  {
+    "source": "paragraph_48",
+    "text": "Unless the context otherwise indicates, all references to \u201cwe\u201d, \u201cus\u201d, \u201cour\u201d, \u201cthe Company\u201d, and \u201cour Company\u201d, are references to KSH International Limited, a company incorporated on July 30, 1979 under the Companies Act, 1956 and having its Registered Office at 11/3, 11/4 and 11/5, Village Birdewadi, Chakan Taluka - Khed, Pune \u2013 410 501, Maharashtra, India and its Corporate Office at 201, Tower 2, Montreal Business Centre, Off Pallod Farms, Baner, Pune \u2013 411 045, Maharashtra, India.",
+    "entities": [
+      {
+        "type": "COMPANY",
+        "text": "KSH International Limited"
+      },
+      {
+        "type": "ADDRESS",
+        "text": "11/3, 11/4 and 11/5, Village Birdewadi, Chakan Taluka - Khed, Pune \u2013 410 501, Maharashtra, India"
+      },
+      {
+        "type": "ADDRESS",
+        "text": "201, Tower 2, Montreal Business Centre, Off Pallod Farms, Baner, Pune \u2013 411 045, Maharashtra, India"
+      }
+    ]
+  },
+  {
+    "source": "paragraph_166",
+    "text": "Kushal Subbayya Hegde, Pushpa Kushal Hegde, Rajesh Kushal Hegde, Rohit Kushal Hegde, Rakhi Girija Shetty, Dhaulagiri Family Trust, Everest Family Trust, Makalu Family Trust, Broad Family Trust, Annapurna Family Trust, Kanchenjunga Family Trust and Waterloo Industrial Park VI Private Limited are the Promoters of our Company.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "text": "Kushal Subbayya Hegde"
+      },
+      {
+        "type": "PERSON",
+        "text": "Pushpa Kushal Hegde"
+      },
+      {
+        "type": "PERSON",
+        "text": "Rajesh Kushal Hegde"
+      },
+      {
+        "type": "PERSON",
+        "text": "Rohit Kushal Hegde"
+      },
+      {
+        "type": "PERSON",
+        "text": "Rakhi Girija Shetty"
+      },
+      {
+        "type": "COMPANY",
+        "text": "Dhaulagiri Family Trust"
+      },
+      {
+        "type": "COMPANY",
+        "text": "Everest Family Trust"
+      },
+      {
+        "type": "COMPANY",
+        "text": "Makalu Family Trust"
+      },
+      {
+        "type": "COMPANY",
+        "text": "Broad Family Trust"
+      },
+      {
+        "type": "COMPANY",
+        "text": "Annapurna Family Trust"
+      },
+      {
+        "type": "COMPANY",
+        "text": "Kanchenjunga Family Trust"
+      },
+      {
+        "type": "COMPANY",
+        "text": "Waterloo Industrial Park VI Private Limited"
+      }
+    ]
+  },
+  {
+    "source": "paragraph_225",
+    "text": "Certain of our KMPs including, Kushal Subbayya Hegde, Rajesh Kushal Hegde, Rohit Kushal Hegde and Rakhi Girija Shetty are also our Executive Directors. Hence, litigation against our Executive Directors have not been included under the heading of KMPs to avoid repetition.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "text": "Kushal Subbayya Hegde"
+      },
+      {
+        "type": "PERSON",
+        "text": "Rajesh Kushal Hegde"
+      },
+      {
+        "type": "PERSON",
+        "text": "Rohit Kushal Hegde"
+      },
+      {
+        "type": "PERSON",
+        "text": "Rakhi Girija Shetty"
+      }
+    ]
+  },
+  {
+    "source": "paragraph_226",
+    "text": "Certain of our SMs including, Sandesh Bhagwat, CEO, Amod Joshi, CFO, Sarthak Malvadkar, CS and Compliance Officer, and Ganesh Prasad, Technical Director, are also our KMPs. Hence, litigation against our KMPs have not been included under the heading of SMs to avoid repetition.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "text": "Sandesh Bhagwat"
+      },
+      {
+        "type": "PERSON",
+        "text": "Amod Joshi"
+      },
+      {
+        "type": "PERSON",
+        "text": "Sarthak Malvadkar"
+      },
+      {
+        "type": "PERSON",
+        "text": "Ganesh Prasad"
+      }
+    ]
+  },
+  {
+    "source": "paragraph_756",
+    "text": "Telephone: +91 22 40094400 Email: ksh.ipo@nuvama.com Website: www.nuvama.com",
+    "entities": [
+      {
+        "type": "PHONE",
+        "text": "+91 22 40094400"
+      },
+      {
+        "type": "EMAIL",
+        "text": "ksh.ipo@nuvama.com"
+      }
+    ]
+  },
+  {
+    "source": "paragraph_780",
+    "text": "Email: ksh.ipo@nuvama.com, prakash.boricha@nuvama.com, and sheetal.parab@nuvama.com",
+    "entities": [
+      {
+        "type": "EMAIL",
+        "text": "ksh.ipo@nuvama.com"
+      },
+      {
+        "type": "EMAIL",
+        "text": "prakash.boricha@nuvama.com"
+      },
+      {
+        "type": "EMAIL",
+        "text": "sheetal.parab@nuvama.com"
+      }
+    ]
+  },
+  {
+    "source": "paragraph_819",
+    "text": "163, 5th Floor, H.T.Parekh Marg Backbay Reclamation Churchgate, Mumbai \u2013 400020 Telephone: 022-68052182 Email: Ipocmg@icicibank.com Website: www.icicibank.com Contact Person: Varun Badai",
+    "entities": [
+      {
+        "type": "ADDRESS",
+        "text": "163, 5th Floor, H.T.Parekh Marg Backbay Reclamation Churchgate, Mumbai \u2013 400020"
+      },
+      {
+        "type": "PHONE",
+        "text": "022-68052182"
+      },
+      {
+        "type": "EMAIL",
+        "text": "Ipocmg@icicibank.com"
+      },
+      {
+        "type": "PERSON",
+        "text": "Varun Badai"
+      }
+    ]
+  },
+  {
+    "source": "paragraph_905",
+    "text": "Telephone: +91-20-26234000 Contact Person: Sharmila Joshi Website: www.indusind.com/ Email: sharmila.joshi@indusind.com",
+    "entities": [
+      {
+        "type": "PHONE",
+        "text": "+91-20-26234000"
+      },
+      {
+        "type": "PERSON",
+        "text": "Sharmila Joshi"
+      },
+      {
+        "type": "EMAIL",
+        "text": "sharmila.joshi@indusind.com"
+      }
+    ]
+  },
+  {
+    "source": "synthetic_test_block",
+    "text": "Additional verification details: Born on August 15, 1998. DOB: 06/05/2000. US SSN is 123-45-6789. Test Credit Card: 4111 1111 1111 1111. Server IP: 192.168.1.100. IPv6 address: 2001:db8:85a3:0000:0000:8a2e:0370:7334.",
+    "entities": [
+      {
+        "type": "DOB",
+        "text": "August 15, 1998"
+      },
+      {
+        "type": "DOB",
+        "text": "06/05/2000"
+      },
+      {
+        "type": "SSN",
+        "text": "123-45-6789"
+      },
+      {
+        "type": "CREDIT_CARD",
+        "text": "4111 1111 1111 1111"
+      },
+      {
+        "type": "IP_ADDRESS",
+        "text": "192.168.1.100"
+      },
+      {
+        "type": "IP_ADDRESS",
+        "text": "2001:db8:85a3:0000:0000:8a2e:0370:7334"
+      }
+    ]
+  }
+]
